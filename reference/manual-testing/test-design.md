@@ -9,12 +9,12 @@ Group inputs that you expect to behave alike. Select a representative from each 
 | Group | Representative | Expected |
 | --- | --- | --- |
 | Allowed whole numbers | 3 | Booking succeeds |
-| Below range | 0 | Range message |
-| Above range | 6 | Range message |
+| Whole numbers below range | 0 | Range message |
+| Whole numbers above range | 6 | Range message |
 | Fraction | 2.5 | Whole number required |
 | Missing | Blank | Range message |
 
-Groups can overlap unless you define them clearly. A fractional value above the range could be useful later, especially when the product has separate messages for multiple problems.
+Define groups to avoid counting the same value in two partitions. This table groups all fractions together. If the product handles fractions outside the range differently, split the group and add examples with their own expected behavior.
 
 ## Boundary value analysis
 

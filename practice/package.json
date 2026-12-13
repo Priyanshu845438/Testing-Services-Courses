@@ -8,6 +8,7 @@
   "scripts": {
     "start": "node server.cjs",
     "test": "playwright test",
+    "test:unit": "node --test unit/booking.test.cjs",
     "test:ui": "playwright test --ui"
   },
   "devDependencies": {

@@ -44,6 +44,6 @@ Remove `?bug=1` and repeat the same steps to confirm the normal page rejects 6. 
 
 **Severity** is how much harm a bug causes. **Priority** is how soon the team plans to fix it. A typo may have low severity and still be urgent if it appears in tomorrow’s launch announcement.
 
-[Manual testing types, techniques and workflows](../reference/manual-testing/README.md)
+Continue with [manual testing foundations](../reference/manual-testing/foundations.md), [testing types and levels](../reference/manual-testing/testing-types.md), or the [full manual testing track](../reference/manual-testing/README.md).
 
 [Course map](README.md) · [Next lesson →](02-test-a-website.md)

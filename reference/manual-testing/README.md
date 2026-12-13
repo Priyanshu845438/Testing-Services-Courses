@@ -1,13 +1,19 @@
 # Manual testing
 
-A manual tester uses the product, checks what happens, and records enough detail for someone else to act on it. Use the [Ticket Desk beginner exercise](../../course/01-find-your-first-bug.md) to try one booking rule before starting this reference.
+Learn how to review a story, design evidence around the riskiest behavior, and report what a team can safely conclude. Try the [first booking bug](../../course/01-find-your-first-bug.md) before taking the full path.
 
-| Read | Use it when |
-| --- | --- |
-| [Testing types and levels](testing-types.md) | You need to decide what to test and how far to go |
-| [Test design techniques](test-design.md) | You have a rule and need a good set of examples |
-| [Testing across a software release](lifecycle.md) | You want to see how testing fits with design, development and release |
-| [Planning, execution and reporting](workflow.md) | You need to organize a test run or explain release risk |
-| [Test case guide](../test-cases/README.md) | You want reusable cases, templates, and a complete set of examples |
+## Learn the workflow
 
-[Foundation syllabus and glossary resources](https://istqb.org/certifications/certified-tester-foundation-level)
+1. [What a manual tester checks](foundations.md) — Test conditions, requirements, evidence, defects and testing principles.
+2. [Testing types and levels](testing-types.md) — Functional, non-functional, smoke, sanity, regression, acceptance and more.
+3. [Review a requirement before testing](requirements-and-reviews.md) — Static reviews, acceptance criteria and examples worth discussing.
+4. [Choose test design techniques](test-design.md) and [work through an example](worked-test-design.md) — Partitions, boundaries, decision tables, states, and the difference between requirement and code coverage.
+5. [Run a test through the lifecycle](lifecycle.md) and [plan and report your results](workflow.md) — Testing during delivery, risk, priorities and release evidence. Use the [risk and test data guide](risk-and-test-data.md) to choose coverage under a deadline.
+6. [Explore a feature](exploratory-testing.md) and [check browser and accessibility behavior](browser-and-accessibility.md) — A charter, practical checks, and observations you can defend.
+7. [Report, triage and verify a defect](defect-triage.md) — Reproduction, impact, confirmation and regression.
+
+## Practice the full process
+
+Use the [60-minute release workbook](release-workbook.md) to produce a case sheet, defect report, retest result and recommendation. The [test case reference](../test-cases/README.md) has copyable templates, a worked suite, and coverage guidance.
+
+[ISTQB Foundation syllabus](https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf) · [Course reference](../README.md)

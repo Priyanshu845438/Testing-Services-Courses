@@ -11,6 +11,8 @@ The form should reject six and explain the allowed range. In the first lesson, y
 
 **[Start the course →](course/README.md)** · [Look up a testing topic](reference/README.md) · [Open the practice guide](practice/README.md)
 
+**Want to go deeper into manual testing?** [Follow the manual testing track](reference/manual-testing/README.md) or try the [60-minute release workbook](reference/manual-testing/release-workbook.md).
+
 ## Choose where to go
 
 - **[Course](course/README.md)** — Eight lessons in order. Start by testing a booking by hand, then try an API, use AI to review test ideas, and build a small portfolio project.

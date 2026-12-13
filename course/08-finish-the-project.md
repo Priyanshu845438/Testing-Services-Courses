@@ -25,4 +25,6 @@ A reader should be able to repeat your checks, understand the impact of the bug,
 
 [Test case and bug report templates](../reference/test-cases/templates.md)
 
-[← Previous lesson](07-run-checks-on-github.md) · [Course map](README.md)
+[← Previous lesson](07-run-checks-on-github.md) · [Try the 60-minute manual testing workbook](../reference/manual-testing/release-workbook.md)
+
+[Course map](README.md)

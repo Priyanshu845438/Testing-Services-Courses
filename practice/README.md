@@ -16,9 +16,10 @@ Install [Node.js 24 LTS](https://nodejs.org/en/download). From your downloaded c
 cd practice
 npm ci
 npx playwright install chromium
+npm run test:unit
 npm test
 ```
 
-Playwright starts the server for the test run. To explore the API yourself, run `npm start` from `practice` and open [the local demo](http://127.0.0.1:4173/). Stop the server with **Ctrl+C** before running Playwright.
+The unit checks run the booking rule directly. Playwright starts the server for the test run. To explore the API yourself, run `npm start` from `practice` and open [the local demo](http://127.0.0.1:4173/). Stop the server with **Ctrl+C** before running Playwright.
 
 [Back to the course](../course/README.md)

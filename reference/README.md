@@ -14,3 +14,5 @@ Use this page when you already have a task in mind. Starting from scratch? [Foll
 | Access remote browsers, real phones, or cloud environments | [Cloud devices](cloud-devices/README.md) |
 
 For shorter stand-alone exercises, try [data and databases](extra-lessons/data-testing.md) or [deeper testing techniques](extra-lessons/deeper-testing-techniques.md).
+
+[Compare evidence across test types](release-evidence.md) · [Standards and official documentation](sources.md)
