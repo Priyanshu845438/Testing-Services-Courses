@@ -45,4 +45,6 @@ The booking rule says 3 is valid and gives no booking history rule. Use “Accep
 
 Use fictional data or approved, redacted examples. Keep credentials, customer details, production logs, and private screenshots out of chat. Read generated code before running it, and run it against the local practice app. Use your observed result as the evidence for a pass or fail.
 
+[AI in testing reference and prompts](ai-in-testing/README.md)
+
 [Next · Test an API](03-api-testing.md) · [Optional · Test an AI product](07-ai-ml-testing.md)

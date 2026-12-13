@@ -1,6 +1,6 @@
-# Software testing for beginners · 2026
+# Software testing course · 2026
 
-Learn to spot problems, write clear bug reports, and use AI to make testing easier. Start in your browser. Coding and AI accounts are optional.
+Learn software testing with Ticket Desk, a small booking app with a bug you can reproduce. Start with the short lessons or look up a topic in the detailed reference. The first exercises run in a browser. Coding and AI accounts are optional.
 
 ## Start here
 
@@ -17,7 +17,20 @@ Learn to spot problems, write clear bug reports, and use AI to make testing easi
 
 Each lesson includes an example, a short task, and an answer you can reveal. To start the hands-on work, download and extract the repository using **Code → Download ZIP** on GitHub. Open `practice/index.html` in your browser. For a quick try, enter **2** and choose **Book tickets**.
 
-## Explore a topic
+## Detailed reference
+
+| Folder | What you can learn and practice |
+| --- | --- |
+| [Manual testing](manual-testing/README.md) | Test levels, functional and non-functional types, exploratory testing, smoke, sanity, regression, test design and release reporting |
+| [Test cases](test-cases/README.md) | Write and review cases, copy templates, run a worked suite and map coverage to requirements |
+| [API testing](api-testing/README.md) | HTTP and JSON, positive and negative tests, schema and contracts, REST, GraphQL, gRPC, webhooks, curl and Postman |
+| [Automation testing](automation-testing/README.md) | Test layers, Playwright, debugging, reusable fixtures, flaky tests and GitHub Actions |
+| [Defensive security testing](security-testing/README.md) | Threat modeling, reviews, authorization, sessions, data handling and reporting |
+| [Load and performance testing](load-testing/README.md) | Smoke, baseline, load, stress, spike, soak and scalability, with a local k6 exercise |
+| [AI in testing](ai-in-testing/README.md) | Copyable prompts, generated case review, debugging, safe team workflows and AI product evaluations |
+| [Cloud devices](cloud-devices/README.md) | Where to access remote browsers and real phones, how to upload and run apps, device coverage, troubleshooting and cloud environment checks |
+
+## Short specialist lessons
 
 | Topic | Short lesson |
 | --- | --- |
@@ -25,5 +38,12 @@ Each lesson includes an example, a short task, and an answer you can reveal. To 
 | Devices and data | [Mobile](09-mobile-app-testing.md) · [Data and databases](10-data-database-testing.md) |
 | Safety and AI quality | [Defensive security checks](05-security-testing.md) · [Testing AI products](07-ai-ml-testing.md) |
 | Working across teams | [Contracts, visual checks, and more](13-advanced-niche-testing.md) |
+
+## Practice tools
+
+- [Ticket Desk](practice/index.html) opens directly from your downloaded folder.
+- Run `npm start` for the [local API lab](api-testing/local-lab.md). Stop it before launching the Playwright suite.
+- Run `npm ci`, `npx playwright install chromium`, and `npm test` from the repository root after installing Node.js 24.
+- Use the [local k6 lab](load-testing/local-k6-lab.md) after installing k6.
 
 [MIT License](LICENSE)

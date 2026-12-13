@@ -25,4 +25,6 @@ Fail. The reply invents a policy. Save the case with the reference text and the 
 
 [OpenAI evaluation best practices](https://platform.openai.com/docs/guides/evaluation-best-practices)
 
+[Detailed AI product evaluation guide](ai-in-testing/evaluating-ai-products.md)
+
 [Back to the course](README.md)

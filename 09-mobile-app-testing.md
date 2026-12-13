@@ -15,4 +15,6 @@ Record the phone, operating system, and browser or app version. Say where you st
 
 </details>
 
+[Cloud devices and mobile testing](cloud-devices/README.md)
+
 [Back to the course](README.md)

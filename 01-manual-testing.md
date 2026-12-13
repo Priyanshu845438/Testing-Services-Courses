@@ -44,4 +44,6 @@ Remove `?bug=1` and repeat the same steps to confirm the normal page rejects 6. 
 
 **Severity** is how much harm a bug causes. **Priority** is how soon the team plans to fix it. A typo may have low severity and still be urgent if it appears in tomorrow’s launch announcement.
 
+[Manual testing types, techniques and workflows](manual-testing/README.md)
+
 [Next · Test a website](06-web-ui-testing.md)

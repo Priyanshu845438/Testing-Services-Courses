@@ -15,4 +15,6 @@ Both targets failed. Only 93 responses met the time target, and there was one er
 
 </details>
 
+[Load testing types and lab](load-testing/README.md)
+
 [Back to the course](README.md)

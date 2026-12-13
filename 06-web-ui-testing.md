@@ -18,4 +18,6 @@ Both messages fit on a small screen. The success message says “Booked 2 ticket
 
 </details>
 
+[Remote browser and device lab](cloud-devices/README.md)
+
 [Next · Accessibility](12-accessibility-compliance-testing.md)

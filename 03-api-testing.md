@@ -22,4 +22,6 @@ The status is 400, `ok` is false, and the message explains that a whole number i
 
 </details>
 
+[API testing reference and labs](api-testing/README.md)
+
 [Next · Automate a check](02-automation-testing.md)

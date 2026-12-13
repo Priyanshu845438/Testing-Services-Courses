@@ -35,4 +35,6 @@ The test that rejects six tickets should fail with “Booked 6 tickets.” Open 
 
 [Playwright writing tests](https://playwright.dev/docs/writing-tests) · [Trace viewer](https://playwright.dev/docs/trace-viewer-intro)
 
+[Automation testing reference](automation-testing/README.md)
+
 [Next · Run checks on GitHub](08-cicd-devops-testing.md)

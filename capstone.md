@@ -23,4 +23,6 @@ The booking range and keyboard flow worked in the normal app on the browser I te
 
 A reader should be able to repeat your checks, understand the impact of the bug, and tell which results you observed. Include your browser and date. Share only fictional data and practice screenshots.
 
+[Test case and bug report templates](test-cases/templates.md)
+
 [Back to the course](README.md)

@@ -15,4 +15,6 @@ It met the recovery time target and missed the data recovery target. After a res
 
 </details>
 
+[Cloud devices and environments](cloud-devices/README.md)
+
 [Back to the course](README.md)

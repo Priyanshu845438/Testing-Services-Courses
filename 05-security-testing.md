@@ -15,4 +15,6 @@ Own booking · allow. Another customer's booking · deny without showing booking
 
 </details>
 
+[Defensive security testing reference](security-testing/README.md)
+
 [Back to the course](README.md)
